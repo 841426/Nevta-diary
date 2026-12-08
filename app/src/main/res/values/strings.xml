@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Nevta Diary</string>
+    <string name="nav_home">नेवता लिखें</string>
+    <string name="nav_list">पूरी डायरी</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="onboarding_title">नेवता डायरी में स्वागत है</string>
+    <string name="onboarding_subtitle">शुरुआत करने के लिए कृपया अपना नाम दर्ज करें। हर नेवता प्रविष्टि के साथ आपका नाम जुड़ेगा।</string>
+    <string name="editor_name_label">संपादक का नाम</string>
+    <string name="editor_name_hint">जैसे: राकेश पटेल</string>
+    <string name="continue_button">आगे बढ़ें</string>
+    <string name="tap_to_continue">जारी रखने के लिए कहीं भी टैप करें</string>
+    <string name="mic_instruction">बोलने के लिए माइक दबाएं\nउदाहरण: "रमेश यादव, हाजीपुर, 501"</string>
+    <string name="mic_listening">सुन रहे हैं… कृपया बोलें</string>
+    <string name="field_name">नाम</string>
+    <string name="field_place">पता / गाँव</string>
+    <string name="field_amount">रकम (₹)</string>
+    <string name="save_entry">सहेजें</string>
+    <string name="last_five_title">अंतिम 5 प्रविष्टियाँ</string>
+    <string name="search_hint">नाम या पता से खोजें…</string>
+    <string name="export_pdf">PDF डाउनलोड</string>
+    <string name="export_csv">Excel / CSV</string>
+    <string name="sync_pending_badge">सिंक बाकी</string>
+    <string name="offline_banner">इंटरनेट नहीं है — प्रविष्टि फोन में सहेजी जाएगी और नेटवर्क आने पर अपने-आप सिंक होगी।</string>
+    <string name="ai_firebase_notice">सूचना: बोलकर स्वचालित विवरण निकालने (Gemini AI) के लिए Firebase आवश्यक है। अभी नमूना पार्सिंग चल रही है — कृपया विवरण जांचकर सुधार लें।</string>
+</resources>
